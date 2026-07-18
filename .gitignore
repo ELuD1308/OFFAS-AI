@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Model weights (large binaries — not committed to git)
+models/*.gguf
+models/*.bin
+
+# Vector store data
+data/vector_store/*.sqlite
+data/vector_store/*.sqlite-*
+
+# Local env / secrets
+.env
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
