@@ -41,7 +41,7 @@ src/
 Requires Python 3.11+ and a C++ toolchain (for llama-cpp-python's build).
 
 ```bash
-git clone https://github.com/god-s-only/kb-copilot.git
+git clone https://github.com/ELuD1308/OFFAS-AI.git
 cd kb-copilot
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
