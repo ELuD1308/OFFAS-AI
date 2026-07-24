@@ -7,6 +7,10 @@ designed to run on the ADTC Standard Laptop profile (8GB RAM, integrated
 graphics only, no discrete GPU, Ubuntu 22.04). No cloud calls, no API keys,
 no internet dependency at inference time.
 
+[![Watch the demo](https://vumbnail.com/1212636030.jpg)](https://vimeo.com/1212636030)
+
+*Click the thumbnail above to watch the demo (GitHub strips embedded video players from READMEs, so this links out to Vimeo).*
+
 ## Use case
 
 Small and medium enterprises across Africa — mobile money agents,
