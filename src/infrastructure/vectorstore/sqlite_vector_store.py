@@ -9,6 +9,7 @@ of chunks) and keeps the deployment story simple.
 """
 
 import json
+import pathlib
 import sqlite3
 
 import numpy as np
@@ -28,6 +29,7 @@ CREATE TABLE IF NOT EXISTS chunks (
 
 class SQLiteVectorStore(VectorStore):
     def __init__(self, db_path: str) -> None:
+        pathlib.Path(db_path).parent.mkdir(parents=True, exist_ok=True)
         self._conn = sqlite3.connect(db_path)
         self._conn.execute(_SCHEMA)
         self._conn.commit()

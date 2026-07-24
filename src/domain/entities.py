@@ -7,7 +7,7 @@ or `presentation`.
 """
 
 from dataclasses import dataclass, field
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 
 
 @dataclass(frozen=True)
@@ -33,7 +33,7 @@ class SupportQuery:
     """An incoming customer support question."""
 
     text: str
-    asked_at: datetime = field(default_factory=lambda: datetime.now(UTC))
+    asked_at: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
 
 
 @dataclass(frozen=True)
