@@ -1,4 +1,4 @@
-# KB Copilot — On-Device Customer Support Assistant
+# OFFAS AI — On-Device Customer Support Assistant
 
 Built for the **Africa Deep Tech Challenge 2026** — Corporate/Enterprise domain.
 
