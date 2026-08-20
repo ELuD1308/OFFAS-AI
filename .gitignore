@@ -9,8 +9,8 @@ env/
 .mypy_cache/
 
 # Model weights (large binaries — not committed to git)
-models/*.gguf
-models/*.bin
+*.gguf
+model/
 
 # Vector store data
 data/vector_store/*.sqlite

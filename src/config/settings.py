@@ -8,7 +8,7 @@ from dataclasses import dataclass
 @dataclass(frozen=True)
 class Settings:
     model_path: str = os.getenv(
-        "KB_MODEL_PATH", "models/qwen2.5-3b-instruct-q4_k_m.gguf"
+        "KB_MODEL_PATH", "model/qwen2.5-3b-instruct-q4_k_m.gguf"
     )
     embedding_model_name: str = os.getenv(
         "KB_EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5"
