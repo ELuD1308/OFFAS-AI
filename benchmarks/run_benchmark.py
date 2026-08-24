@@ -12,9 +12,10 @@ Usage:
 
 import argparse
 import pathlib
-import resource
 import sys
 import time
+import os
+import psutil
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
@@ -24,10 +25,9 @@ TPS_REFERENCE = 15.0
 RAM_BUDGET_GB = 7.0
 
 
-def peak_rss_gb() -> float:
-    """Peak resident set size in GB (Linux: ru_maxrss is in KB)."""
-    return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1024 * 1024)
-
+def peak_rss_gb():
+    process = psutil.Process(os.getpid())
+    return process.memory_info().rss / (1024 ** 3)
 
 def run(prompts: list[str]) -> None:
     use_case = get_answer_support_query_use_case()
